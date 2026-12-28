@@ -207,4 +207,4 @@ Save the CloudFormation outputs: `ApiBaseUrl`, `CognitoUserPoolId`, `CognitoClie
 
 ## 👥 Contributors
 
-- **Member 1** — [@Dhairya-v72](https://github.com/Dhairya-v72)
+- **Member** — [@Dhairya-v72](https://github.com/Dhairya-v72)
