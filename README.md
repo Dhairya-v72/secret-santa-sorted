@@ -4,7 +4,7 @@
 
 ### *One circle. Fair gifts. Private reveals.*
 
-A privacy-first, serverless Secret Santa gift exchange platform built on **AWS** for **WeMakeDevs Winter Hacks (Bharat Builds Tour)**.
+A privacy-first, serverless Secret Santa gift exchange platform **.
 
 [![AWS Serverless](https://img.shields.io/badge/AWS-Lambda%20%7C%20API%20Gateway%20%7C%20DynamoDB%20%7C%20Cognito-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)](https://aws.amazon.com/)
 [![Node.js](https://img.shields.io/badge/Node.js-22.x-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)](https://nodejs.org/)
